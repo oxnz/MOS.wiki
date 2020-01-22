@@ -21,6 +21,7 @@ Sectors = Cylinders * Heads * SectorsPerTrack
 # create image of size: 10M = 20 * 16 * 63
 dd if=/dev/zero of=os.img bs=512 count=20480
 # alt: bximage
+fdisk -luc os.img
 ```
 
 
