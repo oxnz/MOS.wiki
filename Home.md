@@ -15,10 +15,10 @@ bochs -qf bochs/config -log bochs/std.log
 
 ### Disk Image
 
-Sectors = Cylinders * Heads * (SectorsPerTrack+1)
+Sectors = Cylinders * Heads * SectorsPerTrack
 
 ```shell
-# create image of size: 10M = 20 * 16 + (63+1)
+# create image of size: 10M = 20 * 16 * 63
 dd if=/dev/zero of=os.img bs=512 count=20480
 # alt: bximage
 ```
